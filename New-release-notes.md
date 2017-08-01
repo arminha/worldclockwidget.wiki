@@ -40,4 +40,19 @@
 
 ![change_key](https://github.com/arminha/worldclockwidget/blob/master/publish/step8.png)
 
-10. 
+10. Paste the new key ---
+
+
+
+![paste](https://github.com/arminha/worldclockwidget/blob/master/publish/step10.png)
+
+
+
+11. Finally verify the key under **current key section**
+
+
+
+![final](https://github.com/arminha/worldclockwidget/blob/master/publish/step11.png)
+
+
+

@@ -1,22 +1,31 @@
 # Sign-up Open Weather Map api key
 
-* After installation of the application will not update weather as weather api key is disabled.
+* After installation of the application version 1.8.6 weather will not update as weather api key is disabled by default. This is because API limitation
 * This release 1.8.6 require weather key to be added.
-* You can get the new api key via sign up
+* You can get the new api key via sign up.
 ##  Steps
+
 1. Click on "settings" icon of the app -
+
 
 ![settings](https://github.com/arminha/worldclockwidget/blob/master/publish/step1.png)
 
+
 2. Click on "!!!Important!!!
+
 
 ![important](https://github.com/arminha/worldclockwidget/blob/master/publish/step2.png)
 
+
 3.  Click on "open weather api key link"
+
 
 ![key link](https://github.com/arminha/worldclockwidget/blob/master/publish/step22.png)
 
+
+
 4. you will redirect to "sign up page". Fill the form here with your **email id** and **user name**. user name can be any unique name 
+
 
 ![signup page](https://github.com/arminha/worldclockwidget/blob/master/publish/step3.png)
 
@@ -40,6 +49,7 @@
 
 ![change_key](https://github.com/arminha/worldclockwidget/blob/master/publish/step8.png)
 
+
 10. Paste the new key ---
 
 
@@ -56,3 +66,6 @@
 
 
 12. you are done. Enjoy!!!
+
+
+Sorry this is one time activity!!
